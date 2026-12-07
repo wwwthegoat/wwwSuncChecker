@@ -27,7 +27,7 @@ Made with ❤️ by **WWW**
 Paste this into your executor and run it:
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/wwwthegoat/wwwSuncChecker/main/WWW_sUNC_Checker.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/wwwthegoat/wwwSuncChecker/main/WWW_sUNC_Checker.luau"))()
 ```
 
 Or copy the contents of `WWW_sUNC_Checker.lua` and run it directly.
