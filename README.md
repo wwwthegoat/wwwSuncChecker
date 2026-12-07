@@ -2,7 +2,9 @@
 
 A small, clean sUNC-style checker for Roblox executors. It runs a set of function tests and shows what your executor **passes**, what **fails**, and what is **missing**.
 
-**Made by WWW**
+Made with ❤️ by **WWW**
+
+![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
 
 ---
 
@@ -16,7 +18,7 @@ A small, clean sUNC-style checker for Roblox executors. It runs a set of functio
 - Stacked pass/fail/missing bar and a score percentage
 - Filter tabs with live counts, plus a search box
 - Copy report button that exports the missing and failed list
-- Draggable window, minimize and close buttons
+- Draggable window with minimize and close buttons
 - `RightShift` hides and shows the UI
 - Monospace, flat design with easy-to-edit colors
 
@@ -25,7 +27,7 @@ A small, clean sUNC-style checker for Roblox executors. It runs a set of functio
 Paste this into your executor and run it:
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/WWW_sUNC_Checker.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/wwwthegoat/wwwSuncChecker/main/WWW_sUNC_Checker.lua"))()
 ```
 
 Or copy the contents of `WWW_sUNC_Checker.lua` and run it directly.
@@ -44,7 +46,6 @@ The tests start automatically when the window opens. Press **run again** to re-t
 
 ## Screenshot
 
-<!-- Add a screenshot here -->
 ![preview](preview.png)
 
 ## Customizing
@@ -53,17 +54,26 @@ All colors are in the `C` table in the UI section of the script, so you can reth
 
 ## Notes
 
-- This is a **sUNC-style** checker and **not** the official sUNC test suite. The score may not match the official number exactly, but it shows what your executor is missing.
+- This is a **sUNC-style** checker, **not** the official sUNC test suite. The score may not match the official number exactly, but it shows what your executor is missing.
 - Some functions (`mouse1click`, `fireclickdetector`, `messagebox`, etc.) can't be tested safely, so they are only checked for existence.
 - The `request` test makes one request to `httpbin.org`.
 - The filesystem tests create and delete temporary files in your executor's workspace folder.
 
 ## Credits
 
-**Made by WWW.**
+Made with ❤️ by **WWW** (`wwwthegoat`)
 
-If you use, modify or share this project, please keep credit to **WWW** and link back to this repository. Do not remove the credit header from the script or claim it as your own.
+If you fork, modify or redistribute this project, you must keep the original credit to **WWW** and the copyright notice in the script header.
 
 ## License
 
-Released under the MIT License. See [LICENSE](LICENSE). The copyright notice and credit must be kept in all copies and forks.
+This project is licensed under the **GNU General Public License v3.0**. See the [LICENSE](LICENSE) file for the full text.
+
+In short, you are free to use, study, modify and share this project, but:
+
+- Any modified version you distribute must also be released under **GPL-3.0**
+- You must make the source code available
+- You must keep the original copyright and credit notices
+- You must clearly state what you changed
+
+Copyright (C) 2025 WWW
