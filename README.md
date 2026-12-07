@@ -30,7 +30,7 @@ Paste this into your executor and run it:
 loadstring(game:HttpGet("https://raw.githubusercontent.com/wwwthegoat/wwwSuncChecker/main/WWW_sUNC_Checker.luau"))()
 ```
 
-Or copy the contents of `WWW_sUNC_Checker.lua` and run it directly.
+Or copy the contents of `WWW_sUNC_Checker.luau` and run it directly.
 
 The tests start automatically when the window opens. Press **run again** to re-test.
 
